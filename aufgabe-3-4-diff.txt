@@ -1,0 +1,7 @@
+In Aufgabe 3 hatten alle Dateien den Status "??".
+Das bedeutet sie waren untracked.
+
+In Aufgabe 4 haben foo.txt und bar.txt den Status "A".
+Das bedeutet sie wurden zur Stage hinzugefügt.
+
+qux.txt bleibt weiterhin "??", da sie nicht mit git add hinzugefügt wurde.
